@@ -27,3 +27,36 @@ small {
   background-color: #ffffff;
   border-radius: 8px;
 }
+
+
+.card-content-box {
+  box-sizing: content-box;
+}
+
+
+.card-border-box {
+  box-sizing: border-box;
+}
+
+
+.card h3 {
+  margin: 0 0 8px;
+}
+
+.card p {
+  margin: 0 0 8px;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.sku {
+  color: #52606d;
+  font-size: 0.875rem;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 1.25rem;
+}
