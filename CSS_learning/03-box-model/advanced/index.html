@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog - Box Model (Advanced)</title>
+    <link rel="stylesheet" href="">
+</head>
+<body>
+
+    <div class="page">
+
+        <header class="page-header">
+            <h1>Product Catalog</h1>
+            <p>Three product in a card system that fits any screen.width.</p>
+        </header>
+
+        <main>
+
+            <section aria-labelledby="Catalog-title">
+                <h2 id="Catalog-title">Featured product</h2>
+
+                <article class="card">
+                    <h3>Business Laptop</h3>
+                    <p class="sku">SKU: LAP-001</p>
+                    <p>Portable computer used by staff for stock entry entry and reports.</p>
+                    <p class="price">1,800 TND</p>
+                    <p><span class="status">In stock</span></p>
+                </article>
+
+                <article class="card">
+                    <h3>Wired Keyboard</h3>
+                    <p class="sku">SKU: KBD-001</p>
+                    <p>Reliable Keyboard for fast data entry at receiving stations.</p>
+                    <p class="price">60 TND</p>
+                    <p><span class="status">Low stock</span></p>
+                </article>
+
+                <article class="card">
+                    <h3>Wireless Mouse</h3>
+                    <p class="sku">SKU: MSE-001</p>
+                    <p>Cordless mouse for workstations where cables get in the way.</p>
+                    <p class="price">45 TND</p>
+                    <p><span class="status">Out of stock</span></p>
+                </article>
+            </section>
+
+            <section aria-labelledby="collapse-tuitle">
+                <h2>Margin collapse</h2>
+                <p>BOx A has bottom of 2rme and box has a top margin of 1.5rem. The gap between them is 2rem, not 3.5rem, because the larger margin wins.</p>
+                <p class="collapse-demo collapse-a">Box A</p>
+                <p class="collapse-demo collapse-b">Box B</p>
+            </section>
+
+            </main>
+
+            <footer class="site-footer">
+                <p>
+                    <small>Created for CSS practice.</small>
+                </p>
+            </footer>
+        
+
+    </div>
+    
+</body>
+</html>
