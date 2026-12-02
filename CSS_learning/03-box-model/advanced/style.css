@@ -1,14 +1,15 @@
 *,
 *::before,
-*::after{
-    box-sizing: border-box;
+*::after {
+  box-sizing: border-box;
 }
 
 body {
     margin: 0;
     font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
     line-height: 1.7;
-    color: #f0f4f8;
+    color: #1f29333;
+    background-color: #f0f4f8;
 }
 
 h1,
@@ -55,9 +56,6 @@ h2 {
     margin: 0 0 0.5rem;
 }
 
-.card p {
-    margin: 0 0 0.5rem;
-}
 
 .card > :last-child {
     margin-bottom: 0;
