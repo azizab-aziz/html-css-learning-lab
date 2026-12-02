@@ -1,0 +1,108 @@
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.7;
+    color: #f0f4f8;
+}
+
+h1,
+h2 {
+    color: #0b3d91;
+    line-height: 1.25;
+}
+
+h1 {
+    margin: 0 0 0.5rem;
+}
+
+h2 {
+    margin: 2rem 0 1rem;
+}
+
+.page {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.page-header,
+.site-footer {
+    text-align: center;
+}
+
+.card {
+    padding: 1.5rem;
+    border: 1px solid #d0d7de;
+    border-radius: 0.5rem;
+    background-color: #ffffff;
+}
+
+.card + .card {
+    margin-top: 1rem;
+}
+
+.card h3 {
+    margin: 0 0 0.5rem;
+}
+
+.card p {
+    margin: 0 0 0.5rem;
+}
+
+.card p {
+    margin: 0 0 0.5rem;
+}
+
+.card > :last-child {
+    margin-bottom: 0;
+}
+
+.sku {
+    color: #52606d;
+    font-size: 0.875rem;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+.status {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border: 1px solid #52606d;
+    border-radius: 999px;
+    font-size: 0.875rem;
+}
+
+
+.collapse-demo {
+    padding: 1rem;
+    border: 1px solid #0b57d0;
+    background-color: #e6f0ff;
+}
+
+.collapse-a {
+    margin: 0 0 2rem;
+}
+
+.collapse-b {
+    margin: 1.5rem 0 0;
+}
+
+.site-footer {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #d9e2ec;
+}
+
+small {
+    color: #52606d;
+    font-size: 0.875rem;
+}
