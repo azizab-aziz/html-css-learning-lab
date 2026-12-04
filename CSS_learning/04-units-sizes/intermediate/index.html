@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit Lab - Units and sizes (Intermediate)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1 class="title">Warehouse Unit Lab</h1>
+        <p>
+          Four units, four behaviors. Each section shows one of them on
+          warehouse content.
+        </p>
+      </header>
+
+      <main>
+        <section>
+          <h2>px: a fixed size</h2>
+          <p>
+            A pixel does not care about its parent, the screen, or the user's
+            font setting.
+          </p>
+          <div class="box-px">
+            This box is exactly 300px wide, with a 1px border.
+          </div>
+          <p class="px-text">
+            This sentence is set to 16px. Change the browser's font size in
+            settings and it stays the same.
+          </p>
+          <p>
+            This sentence is set to 1rem. It follows the browser's font size.
+          </p>
+        </section>
+
+        <section>
+          <h2>%: relative to the parent</h2>
+          <p>
+            The container around this page is 80% of the window. The box below
+            is 50% of the container.
+          </p>
+          <div class="box-percent">50% of the container</div>
+        </section>
+
+        <section>
+          <h2>em: relative to the font size</h2>
+          <p>
+            The padding of each tag is set in em, so it grows with the tag's own
+            text.
+          </p>
+          <p>
+            <span class="tag">In stock</span>
+            <span class="tag tag-large">Low stock</span>
+          </p>
+          <p>
+            Nested lists with <code>font-size: 1.2em</code> compound, because
+            each level multiplies its parent's size.
+          </p>
+          <ul class="tree-em">
+            <li>
+              Warehouse
+              <ul>
+                <li>
+                  Zone A
+                  <ul>
+                    <li>Shelf A-01</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>rem: relative to the root</h2>
+          <p>
+            The same list with <code>1.2rem</code> never compounds, because
+            every level is measured from the root.
+          </p>
+          <ul class="tree-rem">
+            <li>
+              Warehouse
+              <ul>
+                <li>
+                  Zone A
+                  <ul>
+                    <li>Shelf A-01</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer>
+        <p><small>Created for CSS practice.</small></p>
+      </footer>
+    </div>
+  </body>
+</html>

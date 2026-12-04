@@ -1,4 +1,4 @@
-# 05 — Box Model
+# 03 — Box Model
 
 How every element becomes a box, and how its size and spacing are counted.
 Theme: the **Warehouse Management Learning Lab**.
