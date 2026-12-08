@@ -1,0 +1,106 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, "segoe UI", Roboto, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #1f2933;
+    background-color: #f0f4f8;
+}
+
+.hero{
+    min-height: 60vh;
+    min-height: 60dvh;
+    padding: 2rem 5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #ffffff;
+    background-color: #0b3d91;
+}
+
+.hero h1{
+    margin: 0 0 1rem;
+    font-size: 2.5rem;
+    line-height: 1.2;
+}
+
+
+.hero-text{
+    max-width: 40ch;
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.page {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+h2 {
+    margin: 0 0 1rem;
+    font-size: 1.75rem;
+    line-height: 1.25;
+    color: #0b3d91;
+}
+
+.card {
+    width: 100%;
+    max-width: 24rem;
+    padding: 1.5rem;
+    border: 1px solid #d0d7de;
+    border-radius: 0.5rem;
+    background-color: #ffffff;
+}
+
+.card + .card {
+    margin: 1rem;
+}
+
+.card h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.25rem;
+}
+
+.card p {
+    margin: 0 0 0.5rem
+}
+
+.card > :last-child {
+    margin-bottom: 0;
+}
+
+.status {
+    display: inline-block;
+    padding: 0.25rem 075rem;
+    border: 1px solid #52606d;
+    border-radius: 999px;
+    font-size: 0.875rem;
+}
+
+.note {
+    max-width: 60ch;
+    margin: 0  0 1.5rem;
+    color: #323f4b;
+}
+
+.site-footer {
+    padding: 1rem;
+    border-top: 1px solid #d9e2ec;
+    text-align: center;
+}
+
+small {
+    color: #52606d;
+    font-size: 0.875rem;
+}
+
+
+
+
