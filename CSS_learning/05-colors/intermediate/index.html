@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=., initial-scale=1.0">
+    <title>Warehouse Color Lab-Colors (Intermediate)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>Warehouse Color Lab</h1>
+            <p>Five ways to look at color, each shown on warehouse content.</p>
+        </header>
+
+        <main>
+
+            <section>
+                <h2>Named colors: stock status</h2>
+                <p>Named colors can quick to write and easy to read. The status is also written in words, so color is never the only signal.</p>
+                <ul class="status-list">
+                    <li class="stock-in">In stock: Business Laptop, 12 units</li>
+                    <li class="stock-low">Low stock: wired Keyboard, 3 units</li>
+                    <li class="stock-out">Out of stock: wireless Mouse, 0 units</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>One color, three notations</h2>
+                <p>These thre blocks are the same blue, written in hex, RGB, and HSL.</p>
+                <div class="block block-hex">Hex: #0b57d0</div>
+                <div class="block block-rgb">RGB: rgb(11, 87, 208)</div>
+                <div class="block block-hsl">HSL: hsl(217, 90%, 43%)</div>
+            </section>
+
+            <section>
+                <h2>HSL: one hue, five lightness levels</h2>
+                <p>Only the last number changes. Lightness 0% is back and 100% is white.</p>
+                <ul class="scale">
+                    <li><div class="switch l-20"></div>hsl(217, 90%, 20%)</li>
+                    <li><div class="switch l-35"></div>hsl(217, 90%, 35%)</li>
+                    <li><div class="switch l-50"></div>hsl(217, 90%, 50%)</li>
+                    <li><div class="switch l-65"></div>hsl(217, 90%, 65%)</li>
+                    <li><div class="switch l-80"></div>hsl(217, 90%, 80%)</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Alpha and opacity</h2>
+                <p>Alpha makes only the color see-through. Opacity the whole element see-through, text included. The second box is deliberately wrong.</p>
+                <div class="tint tint-alpha">Alpha: the background is pale and the text is solid.</div>
+                <div class="tint tint-opacity">Opacity: the text fades with the box.</div>
+            </section>
+
+            <section>
+                <h2>Contrast</h2>
+                <p class="low-contrast">Light gray text on white. Hard to read, at about 2.3:1.</p>
+                <p class="good-contrast">Dark gray text on white. Easy to read, at about 6.5:1.</p>
+                <p>Normal text needs at least a 4.5:1</p>
+            </section>
+
+        </main>
+
+        <footer>
+            <p><small>Created for CSS practice.</small></p>
+        </footer>
+
+    </div>
+    
+</body>
+</html>
