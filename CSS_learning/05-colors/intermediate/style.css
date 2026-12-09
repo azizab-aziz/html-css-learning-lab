@@ -1,0 +1,152 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1 {
+  color: navy;
+}
+
+h2 {
+  margin-top: 2rem1;
+  color: #0b3d91;
+}
+
+header,
+footer {
+  text-align: center;
+}
+
+small {
+  color: #52606d;
+  font-size: 0.875rem;
+}
+
+.status {
+  padding: 0;
+  list-style: none;
+}
+
+.status-list li {
+  margin-bottom: 05rem;
+  padding-left: 075rem;
+  border-left: 0.25rem solid currentcolor;
+}
+
+.stock-in {
+  color: darkgreen;
+}
+
+.stock-low {
+  color: saddlebrown;
+}
+
+.stock-out {
+  color: darkred; /* about 10:1 */
+}
+
+/* 2. One color, three notations -----------------------------
+   The browser reports all three as rgb(11, 87, 208). */
+.block {
+  margin-bottom: 0.5rem;
+  padding: 1rem;
+  color: #ffffff; /* about 6.4:1 on this blue */
+  font-weight: bold;
+}
+
+.block-hex {
+  background-color: #0b57d0;
+}
+
+.block-rgb {
+  background-color: rgb(11, 87, 208);
+}
+
+.block-hsl {
+  background-color: hsl(217, 90%, 43%);
+}
+
+/* 3. HSL scale ---------------------------------------------- */
+.scale {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.scale li {
+  display: inline-block; /* preview: module 09 */
+  width: 8rem;
+  margin: 0 0.5rem 0.5rem 0;
+  font-size: 0.875rem;
+  vertical-align: top;
+}
+
+.swatch {
+  height: 4rem;
+  margin-bottom: 0.25rem;
+  border: 1px solid #d0d7de;
+}
+
+.l-20 {
+  background-color: hsl(217, 90%, 20%);
+}
+
+.l-35 {
+  background-color: hsl(217, 90%, 35%);
+}
+
+.l-50 {
+  background-color: hsl(217, 90%, 50%);
+}
+
+.l-65 {
+  background-color: hsl(217, 90%, 65%);
+}
+
+.l-80 {
+  background-color: hsl(217, 90%, 80%);
+}
+
+/* 4. Alpha and opacity -------------------------------------- */
+.tint {
+  margin-bottom: 0.5rem;
+  padding: 1rem;
+  border: 1px solid #0b57d0;
+}
+
+/* Alpha: only the background is see-through */
+.tint-alpha {
+  background-color: rgb(11 87 208 / 0.15);
+}
+
+/* Opacity: the whole element fades, text and border included.
+   Never use it to make a background lighter. */
+.tint-opacity {
+  background-color: #0b57d0;
+  opacity: 0.15;
+}
+
+/* 5. Contrast ----------------------------------------------- */
+.low-contrast {
+  color: #aaaaaa; /* about 2.3:1 on white: fails */
+}
+
+.good-contrast {
+  color: #52606d; /* about 6.5:1 on white: passes */
+}
