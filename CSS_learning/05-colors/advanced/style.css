@@ -1,0 +1,232 @@
+:root {
+    --primary: hsl(217,90%, 43%);
+    --primary-dark: hsl(217, 90%, 25%);
+    --primary-light: hsl(217, 90%, 95%);
+
+    
+
+    --text: hsl(210, 20%, 15%);
+    --text-muted: hsl(210, 15%, 35%);
+    --border: hsl(210, 20%, 85%);
+    --surface: hsl(210, 25%, 97%);
+    --white: hsl(0, 0%, 100%);
+
+    --success-text: hsl(145, 63%, 22%);
+    --success-bg: hsl(145, 45%, 92%);
+    --warning-text: hsl(35, 90%, 20%);
+    --danger-text: hsl(0, 70%, 30%);
+    --danger-bg: hsl(0, 80%, 94%);
+
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--text);
+    background-color: var(--surface);
+}
+
+.hero {
+    padding: 4rem 5vw;
+    color: var(--white);
+    background-color: var(--primary-dark);
+    background-image: linear-gradient(135deg, var(--primary), var(--primary-dark));
+}
+
+.hero h1 {
+    padding: 0  0 1rem;
+    font-size: 2.5rem;
+    line-height: 1.2;
+}
+
+.hero text {
+    max-width: 40ch;
+    margin: 0 0 1.5rem;
+    font-size: 1.25rem;
+}
+
+.hero-action {
+    margin: 0;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.5rem 1.25rem;
+    border-radius: 0.25rem;
+    color: var(--primary-dark);
+    background-color: var(--white);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+    background-color: var(--primary-light);
+}
+
+.button:focus-visible {
+    outline: 3px solide var(--white);
+    outline-offset: 3px;
+}
+
+.page {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+section + section {
+    margin-top: 3rem;
+}
+
+h2 {
+    margin:  0 0 1rem;
+    font-size: 1.75rem;
+    line-height: 1.25;
+    color: var(--primary-dark);
+}
+
+a {
+    color: var(--primary);
+}
+
+a:hover,
+a:focus-visible {
+    color: var(--primary-dark);
+}
+
+.callout {
+    margin: 0 0 1rem;
+    padding: 0.75rem 1rem;
+    border-left: 0.25rem solid var(--primary);
+    background-color: var(--primary-light);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+}
+
+caption {
+    padding-bottom: 0.5rem;
+    font-weight: bold;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--border);
+    text-align: left;
+}
+
+code {
+    font-size: 0.875rem;
+}
+
+.swatch {
+    display: inline-block;
+    width: 3rem;
+    height: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 0.25rem;
+    vertical-align:middle ;
+}
+
+.sw-primary {
+    background-color: var(--primary);
+}
+
+.sw-primary-dark {
+    background-color: var(--primary-dark);
+}
+
+.sw-primary-light {
+    background-color: var(--primary-light);
+}
+
+.sw-text {
+    background-color: var(--text);
+}
+
+.sw-text-muted {
+    background-color: var(--text-muted);
+}
+
+.sw-border {
+    background-color: var(--border);
+}
+
+.sw-surface {
+    background-color: var(--surface);
+}
+
+
+.card {
+    max-width: 24rem;
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background-color: var(--white);
+}
+
+.card + .card {
+    margin-top: 1rem;
+}
+
+.card h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.25rem;
+}
+
+.card p {
+    margin: 0 0 0.5rem;
+}
+
+.card > :last-child {
+    margin-bottom: 0;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: bold;
+}
+
+.badge-in {
+    color: var(--success-text);
+    background-color: var(--success-bg);
+}
+
+.badge-low {
+    color: var(--warning-text);
+    background-color: var(--warning-bg);
+}
+
+.badge-out {
+    color: var(--danger-text);
+    background-color: var(--danger-bg);
+}
+
+.site-footer {
+    padding: 1rem;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+small {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
