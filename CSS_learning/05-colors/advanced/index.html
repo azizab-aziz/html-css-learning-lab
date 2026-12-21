@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Brand Colors - Colors (Advanced)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>StockFlow Brand Colors</h1>
+        <p class="hero-text">One for the whole product: seven core colors and three status pairs, each checked for contrast.</p>
+        <p class="hero-actions"><a class="button" href="#palette">See the palette</a></p> 
+    </header>
+
+    <main class="page">
+
+        <section id="palette" aria-labelledby="palette-title">
+            <h2 id="palette-title">The palette</h2>
+            <p>The three blues share a hue and a saturation. Only the lightness changes, which is why HSL is the notation used here.</p>
+
+            <table>
+                <caption>Brand and neutral colors</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Role</th>
+                        <th scope="col">Value (HSL)</th>
+                        <th scope="col">Swatch</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Primary: links and buttons</th>
+                        <td><code>hsl(217, 90%, 43%)</code></td>
+                        <td><span class="swatch sw-primary"></span></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Primary dark: headings and hover</th>
+                         <td><code>hsl(217, 90%, 25%)</code></td>
+                        <td><span class="swatch sw-primary"></span></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Primary light: tined panels</th>
+                         <td><code>hsl(217, 90%, 95%)</code></td>
+                        <td><span class="swatch sw-primary"></span></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Text</th>
+                         <td><code>hsl(210,  20%, 15%)</code></td>
+                        <td><span class="swatch sw-primary"></span></td>
+                    </tr>
+                    <tr>
+                        <th scope="row"> Muted text</th>
+                         <td><code>hsl(210,  15%, 35%)</code></td>
+                        <td><span class="swatch sw-text-muted"></span></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Border</th>
+                         <td><code>hsl(210,  20%, 85%)</code></td>
+                        <td><span class="swatch sw-surface"></span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section aria-labelledby="status-title">
+            <h2 id="status-title">Status colors</h2>
+            <p class="callout">Status is always written in words. The color supports the word and never replaces it.</p>
+
+            <article class="card">
+                <h3>Business Laptop</h3>
+                <p>SKU: LAP-001 . 12 units</p>
+                <p><span class="badge badge-in">In stock</span></p>
+            </article>
+
+            <article class="card">
+                <h3>Wired Keyboard</h3>
+                <p>SKU: KBD-001 . 3units</p>
+                <p><span class="badge badge-low">LMow stock</span></p>
+            </article>
+
+            <article class="card">
+                <h3>Wireless Mouse</h3>
+                <p>SKU: MSE-001 . 0 units</p>
+                <p><span class="badge badge-out">Out of stock</span></p>
+            </article>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p><small>Created for CSS practice.</small></p>
+    </footer>
+
+    
+</body>
+</html>
