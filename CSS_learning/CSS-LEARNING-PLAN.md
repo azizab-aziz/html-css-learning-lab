@@ -6,7 +6,7 @@
 
 ---
 
-## 📁 Folder Structure (Per Module)
+##  Folder Structure (Per Module)
 
 Each module folder contains:
 
@@ -23,7 +23,7 @@ Each module folder contains:
 
 ---
 
-## 📖 How the 3 Versions Work
+##  How the 3 Versions Work
 
 ### Basic (index.html + style.css)
 - Direct practice from tutorial
@@ -45,7 +45,7 @@ Each module folder contains:
 
 ---
 
-## 🎯 Example: Module 03 - Box Model
+##  Example: Module 03 - Box Model
 
 ### Basic (box-model/index.html)
 ```html
@@ -76,7 +76,7 @@ Each module folder contains:
 
 ---
 
-## 🔧 How to Add CSS to Your HTML Project
+##  How to Add CSS to Your HTML Project
 
 You have two projects:
 
@@ -132,7 +132,7 @@ git commit -m "Add CSS styling - Phase 2"
 
 ---
 
-## 📊 Current Status
+##  Current Status
 
 | Project | Purpose | Status |
 |---------|---------|--------|
@@ -141,7 +141,7 @@ git commit -m "Add CSS styling - Phase 2"
 
 ---
 
-## ✅ Ready to Start CSS
+##  Ready to Start CSS
 
 **Next action:** 
 1. Start your tutorial (Chapter 1)
@@ -153,7 +153,7 @@ git commit -m "Add CSS styling - Phase 2"
 
 ---
 
-## 🔄 Quick Reference Prompts
+##  Quick Reference Prompts
 
 | Situation | Send This |
 |-----------|-----------|
@@ -172,7 +172,7 @@ Start your tutorial and let me know when you're done with Chapter 1! 🚀
 
 # the part of the css learning 
 
-## 🎨 Project 3: CSS Learning Lab
+##  Project 3: CSS Learning Lab
 
 ### Structure Created
 
@@ -224,7 +224,7 @@ Start your tutorial and let me know when you're done with Chapter 1! 🚀
 
 ---
 
-## 🔗 How Projects Connect
+##  How Projects Connect
 
 ```
 html-css-learning-lab/     (Learning CSS)
@@ -242,7 +242,7 @@ financial-advisory-platform/  (Apply skills)
 
 ---
 
-## 📋 Quick Reference Prompts
+##  Quick Reference Prompts
 
 | To Continue | Send This Message |
 |-------------|-------------------|
@@ -255,7 +255,7 @@ financial-advisory-platform/  (Apply skills)
 
 # Part 2: Clear & Precise Documentation
 
-## 🎯 Project Summary
+##  Project Summary
 
 ### What We've Accomplished
 
@@ -291,7 +291,7 @@ C:\Users\medaz\
 
 ---
 
-## 📖 Financial Advisory Platform - Detailed Breakdown
+##  Financial Advisory Platform - Detailed Breakdown
 
 ### Purpose
 A booking platform for a multi-service financial firm. Used to practice HTML while building a real, useful website.
@@ -327,18 +327,18 @@ A booking platform for a multi-service financial firm. Used to practice HTML whi
 
 | Rule | Implementation |
 |------|----------------|
-| scope="col" not "column" | ✅ Used in hours.html |
-| "(required)" in labels | ✅ All required fields |
-| Label + input in div | ✅ Not using <br> |
-| Consistent navigation | ✅ Same nav on all pages |
-| aria-current="page" | ✅ On active link |
-| Skip links | ✅ On every page |
-| Descriptive captions | ✅ "Operating hours: Monday to Friday" |
-| Semantic HTML | ✅ header, main, footer, article |
+| scope="col" not "column" | Used in hours.html |
+| "(required)" in labels |  All required fields |
+| Label + input in div |  Not using <br> |
+| Consistent navigation |  Same nav on all pages |
+| aria-current="page" |  On active link |
+| Skip links |  On every page |
+| Descriptive captions |  "Operating hours: Monday to Friday" |
+| Semantic HTML |  header, main, footer, article |
 
 ---
 
-## 🎓 CSS Learning Lab - Detailed Breakdown
+##  CSS Learning Lab - Detailed Breakdown
 
 ### Tutorial Alignment
 
@@ -478,7 +478,7 @@ Your tutorial covers these chapters in order:
 
 ---
 
-## 🚀 How to Continue
+## How to Continue
 
 ### Starting CSS Learning
 1. Watch Chapter 1 of your tutorial
@@ -503,15 +503,15 @@ mkdir css
 
 ---
 
-## 📊 Current Status Summary
+##  Current Status Summary
 
 | Item | Location | Status |
 |------|----------|--------|
-| Financial Project | C:\Users\medaz\financial-advisory-platform\ | ✅ HTML Complete |
-| CSS Learning Lab | C:\Users\medaz\Desktop\html-css-learning-lab\ | ✅ Ready |
-| 22 CSS Modules | Above + 01-22 folders | ✅ Created |
-| Git Repository | financial-advisory-platform | ✅ 1 commit |
-| Plan Document | CSS-LEARNING-PLAN.md | ✅ Complete |
+| Financial Project | C:\Users\medaz\financial-advisory-platform\ |  HTML Complete |
+| CSS Learning Lab | C:\Users\medaz\Desktop\html-css-learning-lab\ |  Ready |
+| 22 CSS Modules | Above + 01-22 folders |  Created |
+| Git Repository | financial-advisory-platform |  1 commit |
+| Plan Document | CSS-LEARNING-PLAN.md |  Complete |
 
 ---
 
