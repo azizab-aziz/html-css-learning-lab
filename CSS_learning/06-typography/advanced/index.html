@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How a Warehouse Management System Works - Typography (Advanced)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="masthead">
+        <div class="masthead-inner measure">
+            <p class="eyebrow">StockFlow field guide</p>
+            <h1>How a Warehouse Management System Works</h1>
+            <p class="byline">By the inventory team . <time datetime="2026-12">December 2026</time></p>
+        </div>
+    </header>
+
+    <main class="page">
+        <article class="article measure">
+            <p class="lead">A warehouse management system (<abbr title="Warehouse Management System">WMS</abbr>)</p>
+            
+            <h2>The inventory problem</h2>
+            <p>Paper records drift out of date. Items are moved without a note, deliveries are logged late, and the numbers stop matching the shelves. A shelf label <code>A-01</code>may hold the wrong product, or done.</p>
+            <p>Each mismatch is small. Together they cause wrong orders, late shipments, and hours spent recounting by hand.</p>
+
+            <h2>How the system works</h2>
+            <p>Every product has a <abbr title="Stock Keeping Unit">SKU</abbr>such as <code>SCN-001</code>, and every shelf has a location code. The system links the two.</p>
+
+            <h3>Receiving products</h3>
+            <ol>
+                <li>Scan the delivery barcode</li>
+                <li>Check the quantity against the purchase order</li>
+                <li>Assign a shelf location</li>
+                <li>Confirm the entry in the system</li>
+            </ol>
+
+            <h3>Tracking stock</h3>
+            <p>Every movement is scanned at pickup and again at drop-off. The system always knows each items's location, and it raises an alert when a product falls below its <em> reorder level</em>.</p>
+
+            <figure class="pull-quote">
+                <blockquote>
+                    <p>The system is only as accurate as the last scan.</p>
+                </blockquote>
+                <figcaption>Receiving team lead, <cite>weekly operation briefing</cite></figcaption>
+            </figure>
+
+            <h2>Benefits</h2>
+            <ul>
+                <li>Accurate stock levels in real time</li>
+                <li>Fewer picking and shipping mistakes</li>
+                <li>Alerts before a product runs out</li>
+            </ul>
+
+            <h2>Limitations</h2>
+            <p>A WMS needs discipline. Staff must scan every movement, and training takes time. A product moved a scan is invisible to the system until the next count.</p>
+
+            <h2>Conclusion</h2>
+            <p>A WMS does not replace careful people. It gives them numbers they can trust. For the full receiving procedure, <a href="mailto:contact@warehouse-lab.com">ask the warehouse team</a>.</p>
+
+        </article>
+    </main>
+
+    <footer class="page-footer">
+        <p><small>Created for CSS practice.</small></p>
+    </footer>
+    
+</body>
+</html>
