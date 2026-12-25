@@ -1,0 +1,150 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #ffffff;
+}
+
+.container{
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+h1,
+h2 {
+    color: #0b3d91;
+    font-weight: 700;
+    line-height: 1.2;
+
+}
+
+h1 {
+    margin: 0 0 1rem;
+    font-size: 2.25rem;
+}
+
+h2 {
+    margin: 2.5rem 0 0.75rem;
+    font-size: 1.5rem;
+}
+
+header,
+footer {
+    text-align: center;
+}
+
+.eyebrow {
+    margin: 0 0 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.80em;
+    text-transform: uppercase;
+    color: #0b57d0;
+}
+
+.lead {
+    max-width: 40ch;
+    margin: 0 auto 1rem;
+    font: 1.25rem/1.5Arial, Helvetica, sans-serif;
+    color: #52606d;
+}
+
+footer{
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid #d0d7de;
+}
+
+small {
+    font-size: 0.875rem;
+    color: #52606d;
+}
+
+p {
+    margin: 0 0 1rem;
+}
+
+strong{
+    color: #0b3d91;
+}
+
+abbr[title] {
+    text-decoration: underline dotted;
+    text-underline-offset: 0.2em;
+}
+
+.overview p + p {
+    text-indent: 1.5rem;
+}
+
+.specs dt {
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #52606d;
+}
+
+.specs dd {
+    margin: 0 0 1rem;
+}
+
+.price {
+    padding: 0.75rem 1rem;
+    border-left: 0.25rem solid #0b57d0;
+    background-color: rgb(11 87 208 / 0.08);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: right;
+    color: #0b3d91;
+}
+
+.steps {
+    margin: 0 0 1rem;
+    padding-left: 1.5rem;
+}
+
+.steps > li {
+    margin-bottom: 0.5rem;
+}
+
+.steps > li:last-child {
+    margin-bottom: 0;
+}
+
+blockquote {
+    margin: 1.5rem 0;
+    padding: 0.5rem 1rem;
+    border-left: 0.25rem solid #0b3d91;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.375rem;
+    font-style: italic;
+    line-height: 1.4;
+    color: #0b3d91;
+}
+
+blockquote p {
+    margin: 0;
+}
+
+a{
+    color: #0b57d0;
+}
+
+a:hover,
+a:focus-visible {
+    color: #0b3d91;
+}
+
+a[href^="mailto:"] {
+    font-weight: 700;
+}
