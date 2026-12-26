@@ -1,0 +1,175 @@
+:root {
+    --primary: hsl(217,90%, 43%);
+    --primary-dark: hsl(217, 90%,25%);
+    --primary-light: hsl(217, 90%, 95%);
+    --text: hsl(210, 20%, 15%);
+    --text-muted: hsl(210, 15%, 35%);
+    --border: hsl(210, 20%, 85%);
+    --surface: hsl(210, 25%, 85%);
+    --white: hsl(0, 0%, 100%);
+    --font-body: system-ui, "Segoe UI", Rboto, Arial, snas-serif;
+    --font-heading: Georgia, "Times New Roman", serif;
+    --font-mono: ui-monospace, "Cascadia Code", Consolas, "Courier New", mnonspace;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--text);
+    background-color: var(--surface);
+
+}
+
+.masthead {
+    padding: 3rem 5vw;
+    color: var(--white);
+    background-color: var(--primary-dark);
+    background-image: linear-gradient(135deg, var(--primary), var(--primary-dark));
+}
+
+.eyebrow {
+    margin: 0 0 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.byline {
+    margin: 0;
+    font-size: 0.9375rem;
+}
+
+.measure {
+    max-width: 65ch;
+    margin: 0 auto;
+    font-size: 1.125rem;
+}
+
+.page {
+    padding: 2rem 5vw;
+}
+
+h1,
+h2, 
+h3 {
+   font-family: var(--font-heading);
+   font-weight: 700;
+   line-height: 1.2;
+   color: var(--primary-dark);
+   text-warp: balnce;
+}
+
+h1 {
+    margin: 0 0 0.75rem;
+    font-size: 2.25rem;
+}
+
+.masthead h1 {
+    color: var(--white);
+}
+
+.article h2 {
+    margin: 3rem 0 0.75rem;
+    font-size: 1.75rem;
+}
+
+.article h3 {
+    margin: 2rem 0 0.5rem;
+    font-size: 1.375rem;
+}
+
+.artcile p {
+    margin: 0 0 1rem;
+}
+
+.lead {
+    font-size: 1.375rem;
+    line-height: 1.5;
+    color: var(--text-mutd);
+}
+
+.article ul,
+.article ol {
+    margin: 0 0 1rem;
+    padding-left: 1.5rem;
+} 
+
+.article li:last-child {
+    margin-bottom: 0;
+}
+
+.pull-quote {
+    margin: 2rem 0;
+    padding: 1rem 1.5rem;
+    border-left: 0.25rem solid var(--primary);
+    background-color: var(--primary-light);
+}
+
+.pull-quote blockuote {
+    margin: 0;
+    font-famly: var(--font-heading);
+    font-size:1.5rem;
+    font-style: italic;
+    line-height: 1.4;
+    color: var(--primary-dark);
+}
+
+.pull-quote p {
+    margin: 0;
+}
+
+.pull-quote figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.875rem;
+    letter-spacing: 0.04em;
+    text-transorm: uppercase;
+    color: var(--text-muted);
+}
+
+abbr[title] {
+    text-decoration: underline dotted;
+    text-underline-offest: 0.2em;
+}
+
+code {
+    padding: 0.1rem 0.35em;
+    border-radius: 0.225rem;
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background-color: var(--primary-light);
+}
+
+a {
+    color: var(--primary);
+    text-underline-offset: 0.15em;
+}
+
+a :hover,
+a:focus-visible {
+  color:var(--primary-dark);
+    
+}
+
+a[href^="mailto:"] {
+    font-weight: 700;
+}
+
+.page-footer {
+    padding: 1.5rem 5vw;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+small {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
