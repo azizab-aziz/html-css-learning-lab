@@ -8,7 +8,7 @@
     --surface: hsl(210, 25%, 85%);
     --white: hsl(0, 0%, 100%);
     --font-body: system-ui, "Segoe UI", Rboto, Arial, snas-serif;
-    --font-heading: Georgia, "Times New Roman", serif;
+    --font-heading: "Merriweather", Georgia, "Times New Roman", serif;
     --font-mono: ui-monospace, "Cascadia Code", Consolas, "Courier New", mnonspace;
 }
 
